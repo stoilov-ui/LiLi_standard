@@ -38,7 +38,7 @@
 | Платформа | Пакет | Изтегляне |
 |-----------|-------|-----------|
 | **Windows 10 / 11 (64-bit)** | Преносим архив (`.zip`) | [LiLi_Standard.zip](https://github.com/stoilov-ui/LiLi_standard/releases/download/12.2026/LiLi_Standard.zip) |
-| **Linux (x86_64)** | Самостоятелен пакет (`.AppImage`) | [LiLi_Standard-x86_64.AppImage](https://github.com/stoilov-ui/LiLi/releases/latest/download/LiLi_Standard-x86_64.AppImage) |
+| **Linux (x86_64)** | Самостоятелен пакет (`.AppImage`) | [LiLi_Standard-x86_64.AppImage](https://github.com/stoilov-ui/LiLi_standard/releases/download/12.2026/LiLi_Standard-x86_64.AppImage) |
 
 **Поддържани операционни системи:**
 - **Windows:** Windows 10 и Windows 11 (64-bit).
